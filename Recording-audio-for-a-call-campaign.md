@@ -29,10 +29,10 @@ Thanks for taking the time to fight back against patent trolls! You're awesome. 
 ## Example
 
 Here's a recording that Adi did for EFF's Trolling effects campaign (not all files included):
-  msg_intro: http://tfrce.s3.amazonaws.com/te-call-intro.mp3
-  msg_ask_zip: http://tfrce.s3.amazonaws.com/te-call-askzip.mp3
-  msg_invalid_zip: http://tfrce.s3.amazonaws.com/te-call-zipagain.mp3
-  msg_call_block_intro: http://tfrce.s3.amazonaws.com/te-call-precall.mp3
-  msg_final_thanks: http://tfrce.s3.amazonaws.com/te-call-thanks.mp3
+* **msg_intro**: http://tfrce.s3.amazonaws.com/te-call-intro.mp3
+* **msg_ask_zip**: http://tfrce.s3.amazonaws.com/te-call-askzip.mp3
+* **msg_invalid_zip**: http://tfrce.s3.amazonaws.com/te-call-zipagain.mp3
+* **msg_call_block_intro**: http://tfrce.s3.amazonaws.com/te-call-precall.mp3
+* **msg_final_thanks**: http://tfrce.s3.amazonaws.com/te-call-thanks.mp3
 
 Send us mp3 files when you're all done (or I can convert from .wav for you too).
