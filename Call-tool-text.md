@@ -1,4 +1,4 @@
-# Text to use for a call that doesn't collect zip code in the form
+# Calls where zip code is collected on the phone
 
 ### msg_intro: 
 "Hi, and welcome to the Trolling Effects call tool. In just a few moments we're going to connect you to your representative so you can tell them to support the Innovation Act when it comes for a vote on Wednesday.  But first we need your zip code so we can lookup your representative."
