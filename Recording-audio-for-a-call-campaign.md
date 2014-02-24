@@ -26,6 +26,18 @@ Here is some example text you can use for a call. You'll need to change it for y
 **msg_final_thanks:** <br>
 Thanks for taking the time to fight back against patent trolls! You're awesome. [or something like that]
 
+## Post-processing the audio
+
+Before sending over the audio, you should try and remove any segments of blank audio at the end and beginning of recordings, and convert them to a lower fidelity format.
+
+If you're on OS X:
+- Use Quicktime to trim the audio. Simply open the audio files in Quicktime, select "Edit" > "Trim", then trim any blank audio at the start and end.
+- Use [Audio Converter](http://www.hewbo.com/free-audio-converter.html) to convert the Audio. Select "Convert to MP3", and under "Settings" choose:
+  - Encoder: "libmp3lame"
+  - Sample Rate: "44100 Hz" 
+  - Channels: "1 Channel Mono"
+  - Bit rate: "64kbps"
+
 ## Example
 
 Here's a recording that Adi did for EFF's Trolling effects campaign (not all files included):
