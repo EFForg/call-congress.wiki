@@ -31,7 +31,11 @@ Thanks for taking the time to fight back against patent trolls! You're awesome. 
 Before sending over the audio, you should try and remove any segments of blank audio at the end and beginning of recordings, and convert them to a lower fidelity format.
 
 If you're on OS X:
-- Use Quicktime to trim the audio. Simply open the audio files in Quicktime, select "Edit" > "Trim", then trim any blank audio at the start and end.
+- Use Quicktime to trim the audio.
+  - Open the audio files in Quicktime
+  - Select "Edit" > "Trim"
+  - Expand the window horizontally to make trimming easier.
+  - Trim any blank audio at the start and end. 
 - Use [Audio Converter](http://www.hewbo.com/free-audio-converter.html) to convert the Audio. Select "Convert to MP3", and under "Settings" choose:
   - Encoder: "libmp3lame"
   - Sample Rate: "44100 Hz" 
