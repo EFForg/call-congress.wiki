@@ -26,6 +26,13 @@ Here is some example text you can use for a call. You'll need to change it for y
 **msg_final_thanks:** <br>
 Thanks for taking the time to fight back against patent trolls! You're awesome. [or something like that]
 
+#### To create a tool where the zip code is collected via the webform:
+
+You need a different **msg_intro:** from above: <br>
+"Hi, and welcome to the Trolling Effects call tool. In just a few moments we're going to connect you to your representative so you can tell them to support the Innovation Act when it comes for a vote on Wednesday."
+
+And you no longer need **msg_ask_zip**.
+
 ## Post-processing the audio
 
 Before sending over the audio, you should try and remove any segments of blank audio at the end and beginning of recordings, and convert them to a lower fidelity format.
