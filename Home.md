@@ -21,7 +21,7 @@ At the time of writing, the ec2 address was `ec2-54-219-216-34.us-west-1.compute
 Then you can simply deploy the latest commit by pushing 
 ```git push production master```
 
-This triggers `/home/ubuntu/git/call-tool.git/post-receive`
+This triggers `/home/ubuntu/git/call-tool.git/hooks/post-receive`
 
 ## How the post-receive hook works
 
