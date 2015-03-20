@@ -38,7 +38,7 @@ The post-receive file:
 ## Logging
 
 * Nginx logs can be found in `/var/log/nginx`
-* Gunicorn logs are disabled by default but can be enabled by adding the `--log-file gunicorn.log` flag in the post-receive file.
+* Gunicorn logs are disabled by default but can be enabled by adding the `--log-file gunicorn.log` flag in the post-receive file. When enabled, they can be found at `/home/ubuntu/apps/call-congress/gunicorn.log`
 
 ## Restarting 
 
