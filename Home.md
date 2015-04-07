@@ -35,6 +35,14 @@ The post-receive file:
 
 4. Restarts gunicorn again.
 
+## Number of gunicorn workers
+
+The number of gunicorn workers should be set based on the performance of the instance the server is running on. From experience an EC2 micro server can handle about 5 workers and an m2.medium instance can handle 20. 
+
+The number of workers is set in this line of the post-receive hook:
+
+`/usr/bin/gunicorn --log-file gunicorn.log --workers=20 -D app:app`
+
 ## Logging
 
 * Nginx logs can be found in `/var/log/nginx`
