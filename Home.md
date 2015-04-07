@@ -50,7 +50,7 @@ The number of workers is set in this line of the post-receive hook:
 
 ## Restarting 
 
-On restart, the server runs two scripts via `rc.local`, one is `~/git-pull-force` and the other is `~/git/call-congress.git/hooks/post-receive`.
+On restart, the server runs two scripts via `/etc/rc.local`, one is `~/git-pull-force` and the other is `~/git/call-congress.git/hooks/post-receive`.
 
 The easiest way to restart the server is simply to run the post-receive hook.
 
